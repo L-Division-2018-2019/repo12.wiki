@@ -29,5 +29,54 @@ The Dronyx Solarino Sand Beach Robotic Cleaner is a particular combination betwe
 
 ![Dimensions[5]](https://www.robotshop.com/media/files/images2/solarino-sand-beach-robotic-cleaner-descdime.jpg)
 
-2. 
+## Components required:
+### 1. Arduino mega
+The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
+
+### 2.IR sensor
+An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
+
+### 3. 60 or 30 rpm DC motor:
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. 
+
+### 4. 2 channel relay:
+The relay module is a separate hardware device used for remote device switching. With it you can remotely control devices over a network or the Internet. Devices can be remotely powered on or off with commands coming from ClockWatch Enterprise delivered over a local or wide area network.
+
+### 5. Potentiometer 10k
+Potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.
+
+### 6. Breadboard 440 pts
+A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate.
+
+### 7. Wire stripper
+A wire stripper is a small, hand-held device used to strip the electrical insulation from electric wires.
+
+### 8. Single strand wire packet
+A wire is a single, usually cylindrical, flexible strand or rod of metal. Wires are used to bear mechanical loads or electricity and telecommunications signals. Wire is commonly formed by drawing the metal through a hole in a die or draw plate.
+
+### 9. LED assorted color
+A light-emitting diode is a semiconductor light source that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons. This effect is called electroluminescence
+
+### 10. Toy servo SG90
+SERVO MOTOR SG90 is a tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. You can use any servo code, hardware or library to control these servos.
+
+### 11. Stepper motor 28BY J48
+A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps.
+
+### 12. Stepper motor driver ULN2003
+ULN2003 Driver Module Stepper Motor Driver, small size and easy to use. It uses the ULN2003 driver chip to amplify the control signal from the Arduino. This Ultra Lightweight and cheap option commonly used to run and control the small applications stepper motors.
+
+### 13. Jump wire male to female and female to female
+A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each end, which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
+
+### 14. 12V 2A Adapter
+
+### 15. 7805 IC
+An integrated circuit, or IC, is small chip that can function as an amplifier, oscillator, timer, microprocessor, or even computer memory. An IC is a small wafer, usually made of silicon, that can hold anywhere from hundreds to millions of transistors, resistors, and capacitors.
+
+### 16. Resistor Box
+The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main advantage of the resistance box is that the variable resistances are available at one point.
+
+### 17. Plastic box to carry all items.
+
 
