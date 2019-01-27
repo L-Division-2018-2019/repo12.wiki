@@ -11,6 +11,8 @@ Our vision is to develop and create a modular mobile platform for multiple purpo
 * Working width: 1300mm / Working depth:15cm
 * Perfect for seaweeds.
 The Dronyx Solarino Sand Beach Robotic Cleaner is a particular combination between the powerful XBOT tracked mobile robot and a rear arm; it is the first ecofriendly, remote-controlled beach cleaning machine able to move both on wet and dry sandy terrain and to remove rubbish and other foreign matter. Totally electrically driven, powered by full isolated GEL batteries and also by solar energy, silent, accurate and robust, Solarino Beach Cleaner provides a comfortable and a low environmental solution for beach cleaning.
+
+
 ![Solarino-Sand beach cleaner[4]](https://www.robotshop.com/media/files/images2/solarino-sand-beach-robotic-cleaner-descimage.jpg)
  It is silent and eco-friendly because Solarino Beach Cleaner Robot does not use internal combustion engines or hydraulic systems; it uses electric linear actuators to configure the working-depth parameter and to execute rubbish unloading operations. Solarino Beach Cleaner Robot is a robust tracked beach cleaning machine based on two electric motors and powered by fully isolated AGM batteries and a solar panel.
 ### Specifications
@@ -29,7 +31,10 @@ The Dronyx Solarino Sand Beach Robotic Cleaner is a particular combination betwe
 
 ![Dimensions[5]](https://www.robotshop.com/media/files/images2/solarino-sand-beach-robotic-cleaner-descdime.jpg)
 
-## Components required:
+
+
+## Components required for making beach cleaning bot:
+
 ### 1. Arduino mega
 The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
 
