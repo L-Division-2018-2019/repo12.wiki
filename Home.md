@@ -82,6 +82,6 @@ An integrated circuit, or IC, is small chip that can function as an amplifier, o
 ### 16. Resistor Box
 The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main advantage of the resistance box is that the variable resistances are available at one point.
 
-### 17. Plastic box to carry all items listed above.
+### 17. Plastic box to carry all the items listed above.
 
 
