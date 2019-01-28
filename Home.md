@@ -32,6 +32,15 @@ The Dronyx Solarino Sand Beach Robotic Cleaner is a particular combination betwe
 ![Dimensions[5]](https://www.robotshop.com/media/files/images2/solarino-sand-beach-robotic-cleaner-descdime.jpg)
 
 
+# DIY Projects on this need statement:-
+
+1. https://www.youtube.com/watch?v=tiD65VBrrRM
+2. https://www.youtube.com/watch?v=QHqOQCOPuTc
+3. https://www.youtube.com/watch?v=l75gbtXfUQk
+4. https://in.pinterest.com/vinzenzweber/beach-cleanup-robots/
+5. http://www.dronyx.com/solarino-beach-cleaner/
+6. https://yellrobot.com/beach-cleaning-robots-thailand/
+
 
 ## Components required for making beach cleaning bot:
 
@@ -62,7 +71,7 @@ A wire is a single, usually cylindrical, flexible strand or rod of metal. Wires 
 ### 9. LED assorted color
 A light-emitting diode is a semiconductor light source that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons. This effect is called electroluminescence
 
-### 10. Toy servo SG90
+### 10.Toy servo SG90
 SERVO MOTOR SG90 is a tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. You can use any servo code, hardware or library to control these servos.
 
 ### 11. Stepper motor 28BY J48
@@ -83,5 +92,23 @@ An integrated circuit, or IC, is small chip that can function as an amplifier, o
 The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main advantage of the resistance box is that the variable resistances are available at one point.
 
 ### 17. Plastic box to carry all the items listed above.
+
+
+<caption>Table 1.Information collected by various sources</caption>
+<table>
+<tr>
+<td>Sl.No</td><td colspan="2">Components or Parts used</td><td>Mechanism/Working principle identified</td><td>Links</td></tr>
+<tr><td></td><td>Electronics</td><td>Mechanical</td><td></td><td></td></tr>
+<tr><td>1</td><td>Aurduino IDE(version 1.8.8)</td><td>Arduino Mega 2560</td><td>Aurduino  has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.</td><td>https://www.arduino.cc/en/Main/Software
+</td></tr>
+<tr><td>2</td><td></td><td>60 or 30 rpm DC motor</td><td>Whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force</td><td>https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html</td></tr>
+<tr><td>3</td><td>Breadboard 440 pts</td><td></td><td>It acts as a terminal point or junction point for connecting all the components</td><td>http://wiring.org.co/learning/tutorials/breadboard/</td></tr>
+<tr><td>4</td><td> </td><td>Toy servo SG90</td><td>Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN</td><td>https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=5&cad=rja&uact=8&ved=2ahUKEwiH4JSC24_gAhUBO48KHd2NBxkQFjAEegQIABAQ&url=https%3A%2F%2Fwww.jameco.com%2Fjameco%2Fworkshop%2Fhowitworks%2Fhow-servo-motors-work.html&usg=AOvVaw2QvvpGV_CmQfoPZ9PEH5cQ</td></tr>
+<tr><td>5</td><td></td><td>Stepper motor driver ULN2003</td><td>It uses the ULN2003 driver chip to amplify the control signal from the Arduino</td><td>https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=10&cad=rja&uact=8&ved=2ahUKEwjCwsLD24_gAhVOfH0KHQ6eDrUQFjAJegQICBAB&url=https%3A%2F%2Fwww.elecrow.com%2Fwiki%2Findex.php%3Ftitle%3DULN2003_Stepper_Motor_Driver&usg=AOvVaw232exmZbMbyF_Wo33xILYZ</td></tr>
+
+
+# Cost estimation for the need statement:-
+The estimated cost for this need statement is around Rs.5000.
+
 
 
