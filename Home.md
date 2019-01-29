@@ -1,4 +1,4 @@
-# Bleach Cleaning Robot
+# Beach Cleaning Robot
 
 ## Abstract
 Our vision is to develop and create a modular mobile platform for multiple purposes and its adaptation into a beach cleaning robot. It would be technically advanced so that it adapts with several sorts of environment and surroundings. With its robust construction the bot will be able to collect strays on the beach as well as in the water.
