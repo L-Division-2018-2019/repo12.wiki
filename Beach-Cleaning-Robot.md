@@ -11,5 +11,5 @@ To design a beach cleaning robot that can collect all the waste from the shore o
 * It should be able to work in different weathers.
 * It should work for at least 5 hours a day.
 ## Functions:
-* It trash collected must be dumbed into garbage bins.
+* The trash collected must be dumbed into garbage bins.
 
