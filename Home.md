@@ -107,7 +107,19 @@ The box which contains the resistors of different values for estimating and comp
 <tr><td>5</td><td></td><td>Stepper motor driver ULN2003</td><td>It uses the ULN2003 driver chip to amplify the control signal from the Arduino</td><td>https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=10&cad=rja&uact=8&ved=2ahUKEwjCwsLD24_gAhVOfH0KHQ6eDrUQFjAJegQICBAB&url=https%3A%2F%2Fwww.elecrow.com%2Fwiki%2Findex.php%3Ftitle%3DULN2003_Stepper_Motor_Driver&usg=AOvVaw232exmZbMbyF_Wo33xILYZ</td></tr>
 
 
-# Cost estimation for the existing solution:-
+
+
+## direct solutions for the need statement:-
+1. Handpicking:-
+   One of the ways is to make groups and volunteerly clean the beach by picking the wastes.
+2. Installing Dustbins:-
+   We have to install dustbins for all 100 meter distance in the shore for people to throw the wastes.
+3. Buying existing solutions:-
+   We can buy the robots which are existing in the market which are high in price.
+
+
+ 
+## Cost estimation for the existing solution:-
 The estimated cost for this need statement is around Rs.711450.
 
 
