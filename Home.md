@@ -40,6 +40,15 @@ The Dronyx Solarino Sand Beach Robotic Cleaner is a particular combination betwe
 4. https://in.pinterest.com/vinzenzweber/beach-cleanup-robots/
 5. http://www.dronyx.com/solarino-beach-cleaner/
 6. https://yellrobot.com/beach-cleaning-robots-thailand/
+7. https://www.instructables.com/id/CleanBOT/
+8. https://www.instructables.com/id/Robot-Crab-Beach-Cleaning/
+9. https://www.instructables.com/id/PANDA-THE-ULTIMATE-CLEANING-ROBOT/
+10. https://nevonprojects.com/rf-controlled-beach-cleaner-robotic-vehicle/
+11. https://ieeexplore.ieee.org/document/7558676
+12. https://www.youtube.com/watch?v=OZ3J1Ctm83A
+13. https://en.m.wikipedia.org/wiki/Sand_cleaning_machine
+14. http://www.ipcbee.com/vol66/019-IEEA2014-A044.pdf
+15. http://www.natalnet.br/lars2013/LARC/Artigo18.pdf
 
 
 ## Components required for making beach cleaning bot:
