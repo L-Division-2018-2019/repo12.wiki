@@ -46,6 +46,7 @@ The Dronyx Solarino Sand Beach Robotic Cleaner is a particular combination betwe
 
 ### 1. Arduino mega
 The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.
+![Arduino Mega](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjfiveD0Z_gAhUCbn0KHSq6BTEQjRx6BAgBEAU&url=https%3A%2F%2Fstore.arduino.cc%2Fusa%2Farduino-mega-2560-rev3&psig=AOvVaw0ajUAiEplzzzJ3tWsHJ9My&ust=1549285596983637)
 
 ### 2.IR sensor
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
