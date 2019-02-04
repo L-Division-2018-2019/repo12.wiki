@@ -43,11 +43,12 @@ Users:
 * Should it be automatic or manual?
 * What type of energy source should be provided?
 * Should it be able to differentiate between trash and valuable things?
-Problem Definition 1.1:
-## Constraints:
+### Problem Definition 1.1:-
+## List of Constraints(Problem Definition Version 1.2):
 * It should hold a minimal of 5kg trash on a single trip.
 * It should be able to work in different weathers.
 * It should work for at least 5 hours a day.
-## Functions:
+### Problem Definition 1.2:-
+## List of Functions(Problem Definition Version 1.3):
 * The trash collected must be dumped into garbage bins.
-
+### Problem Definition 1.3:- 
