@@ -31,6 +31,19 @@ The Dronyx Solarino Sand Beach Robotic Cleaner is a particular combination betwe
 
 ![Dimensions[5]](https://www.robotshop.com/media/files/images2/solarino-sand-beach-robotic-cleaner-descdime.jpg)
 
+### 2. RF Controlled Beach Cleaner Robotic Vehicle
+
+Cleanliness is vital and intuitive when it comes to public places because huge number of people use beaches and parks for recreational purpose every day. This includes children and senior citizens too, which further increases the risk of spreading of diseases due to dirty environment and rotten garbage.
+RF Controlled Garbage Cleaners can be a big relief for this task of cleaning garbage from the places like beach. Here this system shown in video is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism. Chain and sprocket based system transmits the power from the electrical motors to the wheels. The system is driven by a microcontroller powered circuitry PCB. Another PCB consists of directional push buttons used to transmit directional commands through rf. The receiver circuit receives these commands and the microprocessor processes these commands to drive the motors as well as the lifter mechanism motor accordingly. The lifter mechanism consists of a chain sprocket arrangement to drive the garbage lifter.
+Collectively these three electrical motors can we wirelessly driven by a Radio Frequency based Remote control. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.
+
+![RF beach cleaninig robot](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
+
+### 3. BeachTech 2800 
+As far as the beach stretches BeachTech 2800 is the all-rounder for medium and large beaches. Despite its compact size the BeachTech 2800 has a broad working width of 2.50 m, resulting in coverage of up to 30,000 m2 per hour. The patented raking, screening and combined cleaning technology guarantees the highest quality and simple operation. Thanks to the unloading height of 2.60 m, the collected waste  can be tipped directly onto a truck or into a container.
+The BeachTech 2800 comes as standard with an integrated  tension roller, screening belt reverse valve, low-maintenance spline-mounted pump, hydraulic lifting finisher and broad tyres. The strong drive of the pick-up roller ensures extremely high  performance and very thorough sifting – even on wet sand. In terms of economy the BeachTech 2800 is first class: broad,  but compact and light, it drastically reduces the tractor’s fuel consumption.
+
+
 
 # DIY Projects on this need statement:-
 
