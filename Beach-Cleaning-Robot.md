@@ -1,6 +1,6 @@
-Designers: Sanjay, Rakshita, Rohan, Sanika.
-Clients: Neha mam.
-Users:
+### Designers: Sanjay, Rakshita, Rohan, Sanika.
+### Clients: Neha mam.
+### Users:
 
 # Question and Answer table:-
 
@@ -19,11 +19,10 @@ Users:
 
 # Requirement table from survey:-
 <table>
-<tr><td>Observation and from Survey</td><td>Requirements</td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>Observation and from Lit.Survey</td><td>Requirements</td></tr>
+<tr><td>Based on the competing products in the market</td><td>The cost of the robot may lie between 4000-5000</td></tr>
+<tr><td>Based on the requirement of the government</td><td>Segrigate wet and dry wastes</td></tr>
+<tr><td>Based on the holding capacity of garbage for hygeine purpose</td><td>The amount of weight it can carry is 5 kgs</td></tr>
 </table>
 
 # Pairwise comparison chart:-
@@ -44,11 +43,13 @@ Users:
 * What type of energy source should be provided?
 * Should it be able to differentiate between trash and valuable things?
 ### Problem Definition 1.1:-
+Design a beach cleaning robot that can collect sufficient amount of garbage, is affordable and user-friendly.
 ## List of Constraints(Problem Definition Version 1.2):
 * It should hold a minimal of 5kg trash on a single trip.
 * It should be able to work in different weathers.
 * It should work for at least 5 hours a day.
 ### Problem Definition 1.2:-
+Design a beach cleaning robot that can collect 5 kg of garbage at one trip, is affordable and user-friendly.It can work for five hours a day and should be able to work in all the weathers
 ## List of Functions(Problem Definition Version 1.3):
 * The trash collected must be dumped into garbage bins.
 ### Problem Definition 1.3:- 
