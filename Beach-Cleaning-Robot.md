@@ -47,7 +47,7 @@
 * The Robot will be controlled by a wireless controlling device.
 
 ### Problem Definition 1.1:-
-Design a beach cleaning robot that is energy conservative,collects enough waste,works for a sufficient amount of time and is user-friendly.
+Design a beach cleaning robot that is energy conservative,collects enough waste,works for a sufficient amount of time and is user-friendly.It should be controlled by a remote controlling device.
 
 
 ## List of Constraints(Problem Definition Version 1.2):
@@ -56,7 +56,7 @@ Design a beach cleaning robot that is energy conservative,collects enough waste,
 * It should work for at least 3 hours a day.
 
 ### Problem Definition 1.2:-
-Design a beach cleaning robot that is energy conservative,collects enough waste,works for a sufficient amount of time and is user-friendly.It should atleast collect 500 grams of waste,work in different weathers and work for atleast 3 hours a day.
+Design a beach cleaning robot that is energy conservative,collects enough waste,works for a sufficient amount of time and is user-friendly.It should be controlled through a wireless controlling device.The Robot should atleast collect 500 grams of waste,work in different weathers and work for atleast 3 hours a day.
 
 
 ## List of Functions(Problem Definition Version 1.3):
@@ -66,4 +66,4 @@ Design a beach cleaning robot that is energy conservative,collects enough waste,
 * It should alert the user when the threshold weight of the garbage is attained.
  
 ### Problem definition 1.3:
-Design a Beach cleaning Robot that cleans the shore as well as floating waste in water and dumps the waste into the dustbin by accepting the mode of operation from the user through a wireless controlling device.It should alert the user once the threshold weight of garbage has been attained.It should carry a maximum garbage of 500 grams of weight and should be able to work for atleast 3 hours a day irrespective of the weather.The Robot should be affordable and smart.
+Design a Beach cleaning Robot that cleans the shore as well as floating waste in water and dumps the waste into the dustbin by accepting the mode of operation from the user.The Robot should be controlled by a wireless controlling device.It should carry a maximum garbage of 500 grams of weight and should be able to work for atleast 3 hours a day irrespective of the weather.It should alert the user once the threshold weight of garbage has been attained.The Robot should be affordable.
