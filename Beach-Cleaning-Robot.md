@@ -10,19 +10,21 @@
 <tr><td>2</td><td>What all waste should it collect?</td><td>Establish client's objective</td></tr>
 <tr><td>3</td><td>Should it be automatic or manual?</td><td>Establish client's objective</td></tr>
 <tr><td>4</td><td>What type of energy source should be provided?</td><td>Establish client's objective</td></tr>
-<tr><td>5</td><td>Should it be able to differentiate between trash and valuable things?</td><td>Establish client's objective</td></tr>
-<tr><td>6</td><td>It should hold a minimal of 5kg trash on a single trip</td><td>Identify Constraints</td></tr>
-<tr><td>7</td><td>It should be able to work in different weathers.</td><td>Identify Constraints</td></tr>
-<tr><td>8</td><td> It should work for at least 5 hours a day.</td><td>Identify Constraints</td></tr>
-<tr><td>9</td><td>The trash collected must be dumped into garbage bins.</td><td>Establish Functions</td></tr>
+<tr><td>5</td><td>Should it be able to differentiate between trash and other things?</td><td>Establish client's objective</td></tr>
+<tr><td>6</td><td>What is the maximum amount of weight the robot can carry?</td><td>Identify Constraints</td></tr>
+<tr><td>7</td><td>Which all weathers is it expected to work in?</td><td>Identify Constraints</td></tr>
+<tr><td>8</td><td> What will be the usage of machine a day?</td><td>Identify Constraints</td></tr>
+<tr><td>9</td><td>Where will the collected thrash be dumped?</td><td>Establish Functions</td></tr>
+<tr><td>10</td><td>How should the robot interact with the user?</td><td>Establish Functions</td></tr>
+<tr><td>11</td><td>What operations are expected from the Robot?</td><td>Establish Functions</td></tr>
 </table>
 
 # Requirement table from survey:-
 <table>
 <tr><td>Observation and from Lit.Survey</td><td>Requirements</td></tr>
 <tr><td>Based on the competing products in the market</td><td>The cost of the robot may lie between 4000-5000</td></tr>
-<tr><td>Based on the requirement of the government</td><td>Segregate wet and dry wastes</td></tr>
-<tr><td>Based on the holding capacity of garbage for hygiene purpose</td><td>The amount of weight it can carry is 5 kgs</td></tr>
+<tr><td>Based on the requirement of the government</td><td>It can segregate wet and dry wastes</td></tr>
+<tr><td>Based on the holding capacity of garbage for hygiene purpose</td><td>The robot can carry a maximum weight of 500 grams.</td></tr>
 </table>
 
 # Pairwise comparison chart:-
@@ -37,21 +39,29 @@
 
 
 ## List of Objectives(Problem Definition Version 1.1):
-* How much can it cost?
-* What all waste should it collect?
-* Should it be automatic or manual?
-* What type of energy source should be provided?
-* Should it be able to differentiate between trash and valuable things?
+* The Robot must be affordable.
+* The Robot should collect dry as well as wet waste.
+* The Robot should be semi-automatic.
+* The source of energy provided should be electrical.
+* The Robot should be able to differentiate between trash and other things.
+
 ### Problem Definition 1.1:-
-Design a beach cleaning robot that can collect sufficient amount of garbage, is affordable and user-friendly.
+Design a beach cleaning robot that is energy conservative,collects enough waste,works for a sufficient amount of time and is user-friendly.
+
+
 ## List of Constraints(Problem Definition Version 1.2):
-* It should hold a minimal of 5kg trash on a single trip.
+* It will hold a maximum weight of 500 grams in one trip.
 * It should be able to work in different weathers.
 * It should work for at least 5 hours a day.
+
 ### Problem Definition 1.2:-
-Design a beach cleaning robot that can collect 5 kg of garbage at one trip, is affordable and user-friendly. It can work for five hours a day and should be able to work in all the weathers
+Design a beach cleaning robot that is energy conservative,collects enough waste,works for a sufficient amount of time and is user-friendly.It should atleast collect 500 grams of waste,work in different weathers and work for atleast 5 hours a day.
+
+
 ## List of Functions(Problem Definition Version 1.3):
 * The trash collected must be dumped into garbage bins.
-* The excess sand collected with trash must be separated.
+* It should accept the mode of operation from the user.
+* It should be able to clean on the shore of the beach as well as the waste floating on water.
+ 
 ### Problem definition 1.3:
-Design a beach cleaning robot that can collect 5kg of garbage at one trip, is affordable and user friendly. It can work for 5 hours a day and should be able to work in all weathers by dumping the garbage into the bins.
+Design a Beach cleaning Robot that cleans the shore as well as water and dumps the waste into the dustbin by accepting the mode of operation from the user.It should carry a maximum garbage of 500 grams of weight and should be able to work for atleast 5 hours a day irrespective of the weather.The Robot should be affordable and smart.
