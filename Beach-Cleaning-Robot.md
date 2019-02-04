@@ -44,6 +44,7 @@
 * The Robot should be semi-automatic.
 * The source of energy provided should be electrical.
 * The Robot should be able to differentiate between trash and other things.
+* The Robot will be controlled by a wireless controlling device.
 
 ### Problem Definition 1.1:-
 Design a beach cleaning robot that is energy conservative,collects enough waste,works for a sufficient amount of time and is user-friendly.
@@ -52,16 +53,17 @@ Design a beach cleaning robot that is energy conservative,collects enough waste,
 ## List of Constraints(Problem Definition Version 1.2):
 * It will hold a maximum weight of 500 grams in one trip.
 * It should be able to work in different weathers.
-* It should work for at least 5 hours a day.
+* It should work for at least 3 hours a day.
 
 ### Problem Definition 1.2:-
-Design a beach cleaning robot that is energy conservative,collects enough waste,works for a sufficient amount of time and is user-friendly.It should atleast collect 500 grams of waste,work in different weathers and work for atleast 5 hours a day.
+Design a beach cleaning robot that is energy conservative,collects enough waste,works for a sufficient amount of time and is user-friendly.It should atleast collect 500 grams of waste,work in different weathers and work for atleast 3 hours a day.
 
 
 ## List of Functions(Problem Definition Version 1.3):
 * The trash collected must be dumped into garbage bins.
 * It should accept the mode of operation from the user.
 * It should be able to clean on the shore of the beach as well as the waste floating on water.
+* It should alert the user when the threshold weight of the garbage is attained.
  
 ### Problem definition 1.3:
-Design a Beach cleaning Robot that cleans the shore as well as water and dumps the waste into the dustbin by accepting the mode of operation from the user.It should carry a maximum garbage of 500 grams of weight and should be able to work for atleast 5 hours a day irrespective of the weather.The Robot should be affordable and smart.
+Design a Beach cleaning Robot that cleans the shore as well as water and dumps the waste into the dustbin by accepting the mode of operation from the user.It should carry a maximum garbage of 500 grams of weight and should be able to work for atleast 3 hours a day irrespective of the weather.The Robot should be affordable and smart.
