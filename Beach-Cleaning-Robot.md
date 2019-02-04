@@ -66,4 +66,4 @@ Design a beach cleaning robot that is energy conservative,collects enough waste,
 * It should alert the user when the threshold weight of the garbage is attained.
  
 ### Problem definition 1.3:
-Design a Beach cleaning Robot that cleans the shore as well as water and dumps the waste into the dustbin by accepting the mode of operation from the user.It should carry a maximum garbage of 500 grams of weight and should be able to work for atleast 3 hours a day irrespective of the weather.The Robot should be affordable and smart.
+Design a Beach cleaning Robot that cleans the shore as well as water and dumps the waste into the dustbin by accepting the mode of operation from the user through a wireless controlling device.It should alert the user once the threshold weight of garbage has been attained.It should carry a maximum garbage of 500 grams of weight and should be able to work for atleast 3 hours a day irrespective of the weather.The Robot should be affordable and smart.
