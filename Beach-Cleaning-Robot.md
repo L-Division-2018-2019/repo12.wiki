@@ -11,10 +11,10 @@
 <tr><td>3</td><td>Should it be automatic or manual?</td><td>Establish client's objective</td></tr>
 <tr><td>4</td><td>What type of energy source should be provided?</td><td>Establish client's objective</td></tr>
 <tr><td>5</td><td>Should it be able to differentiate between trash and valuable things?</td><td>Establish client's objective</td></tr>
-<tr><td>6</td><td>It should hold a minimal of 5kg trash on a single trip</td><td>Identify Constraints</td></tr>
-<tr><td>7</td><td>It should be able to work in different weathers.</td><td>Identify Constraints</td></tr>
-<tr><td>8</td><td> It should work for at least 5 hours a day.</td><td>Identify Constraints</td></tr>
-<tr><td>9</td><td>The trash collected must be dumped into garbage bins.</td><td>Establish Functions</td></tr>
+<tr><td>6</td><td>What should be the maximum weight of garbage it can hold?</td><td>Identify Constraints</td></tr>
+<tr><td>7</td><td>Should it be able to work in different weathers?</td><td>Identify Constraints</td></tr>
+<tr><td>8</td><td>How long should it work in a day?</td><td>Identify Constraints</td></tr>
+<tr><td>9</td><td>Where should the collected garbage be dumped?</td><td>Establish Functions</td></tr>
 </table>
 
 # Requirement table from survey:-
@@ -49,7 +49,10 @@ Design a beach cleaning robot that can collect sufficient amount of garbage, is 
 * It should be able to work in different weathers.
 * It should work for at least 5 hours a day.
 ### Problem Definition 1.2:-
-Design a beach cleaning robot that can collect 5 kg of garbage at one trip, is affordable and user-friendly.It can work for five hours a day and should be able to work in all the weathers
+Design a beach cleaning robot that can collect 5 kg of garbage at one trip, is affordable and user-friendly.It can work for five hours a day and should be able to work in all the weathers.
 ## List of Functions(Problem Definition Version 1.3):
 * The trash collected must be dumped into garbage bins.
+
 ### Problem Definition 1.3:- 
+Design a beach cleaning robot that can collect 5 kg of garbage at one trip, is affordable and user-friendly.It can work for five hours a day and should be able to work in all the weathers by dumping the garbage into the bins.
+
