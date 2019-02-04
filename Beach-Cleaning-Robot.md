@@ -37,19 +37,25 @@
 
 
 ## List of Objectives(Problem Definition Version 1.1):
-* How much can it cost?
-* What all waste should it collect?
-* Should it be automatic or manual?
-* What type of energy source should be provided?
-* Should it be able to differentiate between trash and valuable things?
+* It will not be expensive.
+* It will collect all types of waste.
+* The machine will be semi-automatic.
+* The source of energy provided should be electrical.
+* It should be able to differentiate between trash and valuable things.
+
 ### Problem Definition 1.1:-
 Design a beach cleaning robot that can collect sufficient amount of garbage, is affordable and user-friendly.
+
+
 ## List of Constraints(Problem Definition Version 1.2):
 * It should hold a minimal of 5kg trash on a single trip.
 * It should be able to work in different weathers.
 * It should work for at least 5 hours a day.
+
 ### Problem Definition 1.2:-
 Design a beach cleaning robot that can collect 5 kg of garbage at one trip, is affordable and user-friendly.It can work for five hours a day and should be able to work in all the weathers.
+
+
 ## List of Functions(Problem Definition Version 1.3):
 * The trash collected must be dumped into garbage bins.
 
