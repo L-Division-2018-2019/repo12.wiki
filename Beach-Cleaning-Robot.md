@@ -43,7 +43,6 @@
 * The Robot should collect dry as well as wet waste.
 * The Robot should be semi-automatic.
 * The source of energy provided should be electrical.
-* The Robot should be able to differentiate between trash and other things.
 * The Robot will be controlled by a wireless controlling device.
 
 ### Problem Definition 1.1:-
