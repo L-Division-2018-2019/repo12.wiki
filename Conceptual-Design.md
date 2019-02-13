@@ -30,6 +30,7 @@
 
 ## Concept 1:-
 
+![concept 1](https://user-images.githubusercontent.com/46962383/52730510-937b7700-2fe1-11e9-9ccf-e7cbc4b8e4e3.jpg)
 
 
 ## Concept 2:-
