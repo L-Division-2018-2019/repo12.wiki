@@ -1,6 +1,6 @@
 # Black Box Representation:-
 
-
+![black box](https://user-images.githubusercontent.com/46962383/52698534-ab2f0d00-2f99-11e9-88cb-2cc02610071d.JPG)
 
 # List of main functions of a system:-
 * The trash collected must be dumped into garbage bins.
