@@ -7,4 +7,6 @@
 * It should accept the mode of operation from the user.
 * It should be able to clean on the shore of the beach as well as the waste floating on water.
 * It should alert the user when the threshold weight of the garbage is attained.
- 
+* Notify when the waste stored in container is full.
+
+# Functional Tree:-
