@@ -35,7 +35,7 @@
 
 ## Concept 2:-
 
-
+![concept 2](https://user-images.githubusercontent.com/46962383/52730775-2d432400-2fe2-11e9-8b9f-91e47744222c.jpg)
 
 ## Concept 3:-
 
