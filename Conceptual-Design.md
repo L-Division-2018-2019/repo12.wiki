@@ -3,10 +3,9 @@
 ![black box](https://user-images.githubusercontent.com/46962383/52698534-ab2f0d00-2f99-11e9-88cb-2cc02610071d.JPG)
 
 # List of main functions of a system:-
-*It should dump waste in the dustbin.
+* It should dump waste in the dustbin.
 * It should accept the mode of operation from the user.
 * It should be able to clean on the shore of the beach as well as the waste floating on water.
 * It should alert the user when the threshold weight of the garbage is attained.
-* Notify when the waste stored in container is full.
 
 # Functional Tree:-
