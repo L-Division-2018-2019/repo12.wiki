@@ -18,7 +18,13 @@
 
 
 # Morphological chart:-
-
+<table>
+<tr><td>Functions\Concepts</td><td>Concept 1</td><td>Concept 2</td><td>Concept 3</td><td>Concept 4</td></tr>
+<tr><td>Movement</td><td>Pulley and Chain system</td><td>Triangular wheels with appropriate belt</td><td>Wheels with teeths</td><td></td></tr>
+<tr><td>Collection of waste</td><td>An agitating Showel in front with mesh on it</td><td>Movable showel in front with agitating mesh as robot's base</td><td>Hooks connected to a conveyer belt</td><td></td></tr>
+<tr><td>Controlling of bot</td><td>remote control with inbuilt wifi</td><td>Bluetooth+remote</td><td>Bluetooth with joystick</td><td></td></tr>
+<tr><td>Alerting the user</td><td>Led light</td><td>Sound sensor(beeping machine)</td><td>----</td><td></td></tr>  
+</table>
 
 
 # Concepts:-
