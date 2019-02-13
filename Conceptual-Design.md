@@ -26,8 +26,17 @@
 <tr><td>Alerting the user</td><td>Led light</td><td>Sound sensor(beeping machine)</td><td>----</td><td>----</td></tr>  
 </table>
 
-
 # Concepts:-
 
+## Concept 1:-
 
 
+
+## Concept 2:-
+
+
+
+## Concept 3:-
+
+
+## Concept 4:-
