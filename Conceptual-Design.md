@@ -11,3 +11,5 @@
 # Functional Tree:-
 
 ![functional tree](https://user-images.githubusercontent.com/46962383/52702212-c7cf4300-2fa1-11e9-8b14-abc670aac4b9.JPG)
+
+# Glass Box Representation:-
