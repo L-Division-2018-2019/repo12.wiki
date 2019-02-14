@@ -1,6 +1,6 @@
 # Black Box Representation:-
 
-![black box new](https://user-images.githubusercontent.com/46962383/52760513-ca7b7800-3035-11e9-90f6-4727ff5e7084.JPG)
+![black box new](https://user-images.githubusercontent.com/46962383/52761884-45935d00-303b-11e9-95fc-c49ffafc8551.JPG)
 
 # List of main functions of a system:-
 * It should dump waste in the dustbin.
