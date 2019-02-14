@@ -20,15 +20,15 @@
 ### Function:-Collection
 <table>
 <tr><td>User Actions</td><td>System behaviour</td></tr>
-<tr><td>Enter input to collect wastes</td><td>The following mechanisms take place</td<</tr>
-<tr><td></td><td>The thrash is collected</td<</tr>
-<tr><td></td><td>The collected thrash is dumped in the storage space</td<</tr>
+<tr><td>Enter input to collect waste</td><td>The following mechanisms take place</td<</tr>
+<tr><td></td><td>The trash is collected</td<</tr>
+<tr><td></td><td>The collected trash is dumped in the storage space</td<</tr>
 </table>
 
 ### Function:-Alerting
 <table>
 <tr><td>User Actions</td><td>System behaviour</td></tr>
-<tr><td></td><td>The weight of thrash is measured</td<</tr>
+<tr><td></td><td>The weight of trash is measured</td<</tr>
 <tr><td></td><td>It compares the weight with threshold weight</td<</tr>
 <tr><td></td><td>It notifies the user if threshold weight is attained through sensors</td<</tr>
 <tr><td>The user controls and dumps the waste</td><td></td<</tr>
