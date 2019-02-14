@@ -12,7 +12,7 @@
 # User interaction-System behavior table:-
 <table>
 <tr><td>Step no.<td>User Actions</td><td>System behaviour</td></tr>
-<tr><td>1<td>Turn on the machine</td><td></td></tr>
+<tr><td>1<td>Turn on the system</td><td></td></tr>
 <tr><td>2<td></td><td>Waits for user input</td></tr>
 <tr><td>3<td>Provides data to system for movement</td><td></td></tr>
 <tr><td>4<td></td><td>Accepts the data</td></tr>
@@ -27,7 +27,7 @@
 <tr><td>13<td></td><td>Alerts the user if weight exceeds threshold weight</td></tr>
 <tr><td>14<td>User dumps the waste</td><td></td></tr>
 <tr><td>15<td>If the work is done,turn off the system</td><td></td></tr>
-<tr><td>16<td></td><td>The machine turns off</td></tr>
+<tr><td>16<td></td><td>The system turns off</td></tr>
 </table>
 
 # Functional Tree:-
