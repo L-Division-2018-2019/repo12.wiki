@@ -8,6 +8,32 @@
 * It should be able to clean on the shore of the beach as well as the waste floating on water.
 * It should alert the user when the threshold weight of the garbage is attained.
 
+# User interaction-System behavior table:-
+### Function:- Movement/controlling
+<table>
+<tr><td>User Actions</td><td>System behaviour</td></tr>
+<tr><td>Use the arrow to move forward</td><td>Accepts signal and moves forward</td<</tr>
+<tr><td>Use the arrow to move backward</td><td>Accepts signal and moves backwards</td<</tr>
+<tr><td>Use the arrow to move left/right</td><td>Accepts signal and moves left/right</td<</tr>
+</table>
+
+### Function:-Collection
+<table>
+<tr><td>User Actions</td><td>System behaviour</td></tr>
+<tr><td>Enter input to collect wastes</td><td>The following mechanisms take place</td<</tr>
+<tr><td></td><td>The thrash is collected</td<</tr>
+<tr><td></td><td>The collected thrash is dumped in the storage space</td<</tr>
+</table>
+
+### Function:-Alerting
+<table>
+<tr><td>User Actions</td><td>System behaviour</td></tr>
+<tr><td></td><td>The weight of thrash is measured</td<</tr>
+<tr><td></td><td>It compares the weight with threshold weight</td<</tr>
+<tr><td></td><td>It notifies the user if threshold weight is attained through sensors</td<</tr>
+<tr><td>The user controls and dumps the waste</td><td></td<</tr>
+</table>
+
 # Functional Tree:-
 
 ![functional tree](https://user-images.githubusercontent.com/46962383/52702212-c7cf4300-2fa1-11e9-8b14-abc670aac4b9.JPG)
