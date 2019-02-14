@@ -26,6 +26,8 @@
 <tr><td>12<td></td><td>Compares the weight with threshold weight</td></tr>
 <tr><td>13<td></td><td>Alerts the user if weight exceeds threshold weight</td></tr>
 <tr><td>14<td>User dumps the waste</td><td></td></tr>
+<tr><td>15<td>If the work is done,turn off the system</td><td></td></tr>
+<tr><td>16<td></td><td>The machine turns off</td></tr>
 </table>
 
 # Functional Tree:-
