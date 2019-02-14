@@ -10,29 +10,22 @@
 * It will be able to level the sand.
 
 # User interaction-System behavior table:-
-### Function:- Movement/controlling
 <table>
-<tr><td>User Actions</td><td>System behaviour</td></tr>
-<tr><td>Use the arrow to move forward</td><td>Accepts signal and moves forward</td<</tr>
-<tr><td>Use the arrow to move backward</td><td>Accepts signal and moves backwards</td<</tr>
-<tr><td>Use the arrow to move left/right</td><td>Accepts signal and moves left/right</td<</tr>
-</table>
-
-### Function:-Collection
-<table>
-<tr><td>User Actions</td><td>System behaviour</td></tr>
-<tr><td>Enter input to collect waste</td><td>The following mechanisms take place</td<</tr>
-<tr><td></td><td>The trash is collected</td<</tr>
-<tr><td></td><td>The collected trash is dumped in the storage space</td<</tr>
-</table>
-
-### Function:-Alerting
-<table>
-<tr><td>User Actions</td><td>System behaviour</td></tr>
-<tr><td></td><td>The weight of trash is measured</td<</tr>
-<tr><td></td><td>It compares the weight with threshold weight</td<</tr>
-<tr><td></td><td>It notifies the user if threshold weight is attained through sensors</td<</tr>
-<tr><td>The user controls and dumps the waste</td><td></td<</tr>
+<tr><td>Step no.<td>User Actions</td><td>System behaviour</td></tr>
+<tr><td>1<td>Turn on the machine</td><td></td></tr>
+<tr><td>2<td></td><td>Waits for user input</td></tr>
+<tr><td>3<td>Provides data to system for movement</td><td></td></tr>
+<tr><td>4<td></td><td>Accepts the data</td></tr>
+<tr><td>5<td></td><td>Reads the data</td></tr>
+<tr><td>6<td></td><td>Moves accordingly</td></tr>
+<tr><td>7<td>Gives command for collection of waste</td><td></td></tr>
+<tr><td>8<td></td><td>Accepts the command</td></tr>
+<tr><td>9<td></td><td>collects the waste</td></tr>
+<tr><td>10<td></td><td>Stores the waste</td></tr>
+<tr><td>11<td></td><td>checks the weight of waste</td></tr>
+<tr><td>12<td></td><td>Compares the weight with threshold weight</td></tr>
+<tr><td>13<td></td><td>Alerts the user if weight exceeds threshold weight</td></tr>
+<tr><td>14<td>User dumps the waste</td><td></td></tr>
 </table>
 
 # Functional Tree:-
