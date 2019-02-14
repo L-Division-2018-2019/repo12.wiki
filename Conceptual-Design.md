@@ -3,10 +3,11 @@
 ![black box new](https://user-images.githubusercontent.com/46962383/52761884-45935d00-303b-11e9-95fc-c49ffafc8551.JPG)
 
 # List of main functions of a system:-
-* It should dump waste in the dustbin.
 * It should accept the mode of operation from the user.
 * It should be able to clean on the shore of the beach as well as the waste floating on water.
 * It should alert the user when the threshold weight of the garbage is attained.
+* It should dump waste in the dustbin.
+* It will be able to level the sand.
 
 # User interaction-System behavior table:-
 ### Function:- Movement/controlling
