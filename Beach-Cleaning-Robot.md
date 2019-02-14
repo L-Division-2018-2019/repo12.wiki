@@ -63,6 +63,7 @@ Design a beach cleaning robot that is energy conservative,collects enough waste,
 * It should accept the mode of operation from the user.
 * It should be able to clean on the shore of the beach as well as the waste floating on water.
 * It should alert the user when the threshold weight of the garbage is attained.
+* it should level the sand.
  
 ### Problem definition 1.3:
-Design a Beach cleaning Robot that cleans the shore as well as floating waste in water.It accepts the mode of operation from the user.The robot should be controlled by a wireless controlling device.It should carry a maximum garbage of 500 grams of weight and should be able to work for atleast 3 hours a day irrespective of the weather.It should alert the user once the threshold weight of garbage has been attained.The robot should be affordable.
+Design a Beach cleaning Robot that cleans the shore as well as floating waste in water.It accepts the mode of operation from the user.The robot should be controlled by a wireless controlling device.It should carry a maximum garbage of 500 grams of weight and should be able to work for atleast 3 hours a day irrespective of the weather.It should alert the user once the threshold weight of garbage has been attained.The robot should be affordable and it should be able to level the ground.
