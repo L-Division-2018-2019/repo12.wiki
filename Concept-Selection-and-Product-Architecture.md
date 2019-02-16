@@ -68,5 +68,20 @@
 <tr><td>Energy consumption</td><td>-3</td><td>It consumes more energy than datum</td></tr>
 </table>
 
+# Selected Design:-
+
+The Design selected is Design Idea 2. 
+
+# Identified list of sub-systems:
+
+<table>
+<tr><td>Sl No</td><td>Sub-system name</td></tr>
+<tr><td>1.</td><td>Controlling of the bot.</td></tr>
+<tr><td>2.</td><td>Movement of the bot.</td></tr>
+<tr><td>3.</td><td>Collection of waste.</td></tr>
+<tr><td>4.</td><td>Alerting the user</td></tr>
+</table>
+
+
 
 
