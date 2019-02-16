@@ -48,7 +48,25 @@
 
 ## Design Idea 3:
 
+<table>
+<tr><td>Objectives</td><td>Score given</td><td>Justification</td></tr>
+<tr><td>Ease of use</td><td>Datum</td><td>It is controlled by in-built wifi and uses chain-pulley system</td></tr>
+<tr><td>Stability</td><td>Datum</td><td>The base height is very less,hence the center of gravity shifts towards the bottom</td></tr>
+<tr><td>Cost</td><td>Datum</td><td>Uses chain-pulley and agitating mesh system</td></tr>
+<tr><td>Portability</td><td>Datum</td><td>Because it is wireless</td></tr>
+<tr><td>Energy consumption</td><td>Datum</td><td>Consumes same energy as datum</td></tr>
+</table>
 
+## Design Idea 4:
+
+<table>
+<tr><td>Objectives</td><td>Score given</td><td>Justification</td></tr>
+<tr><td>Ease of use</td><td>-10</td><td>It is </td></tr>
+<tr><td>Stability</td><td>0</td><td>It is as stable as datum s</td></tr>
+<tr><td>Cost</td><td>14</td><td>Usage of Robotic arms parts is expensive</td></tr>
+<tr><td>Portability</td><td>0</td><td>Because it is same as Datum</td></tr>
+<tr><td>Energy consumption</td><td>-3</td><td>It consumes more energy than datum</td></tr>
+</table>
 
 
 
