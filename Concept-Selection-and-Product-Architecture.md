@@ -61,7 +61,7 @@
 
 <table>
 <tr><td>Objectives</td><td>Score given</td><td>Justification</td></tr>
-<tr><td>Ease of use</td><td>-10</td><td>It is </td></tr>
+<tr><td>Ease of use</td><td>-10</td><td>It uses bluetooth which ranges only to some extent </td></tr>
 <tr><td>Stability</td><td>0</td><td>It is as stable as datum s</td></tr>
 <tr><td>Cost</td><td>14</td><td>Usage of Robotic arms parts is expensive</td></tr>
 <tr><td>Portability</td><td>0</td><td>Because it is same as Datum</td></tr>
