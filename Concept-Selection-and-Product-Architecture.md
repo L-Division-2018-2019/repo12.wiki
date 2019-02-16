@@ -25,6 +25,7 @@
 # Justification of Pugh chart:-
 
 ## Design Idea 1:
+
 <table>
 <tr><td>Objectives</td><td>Score given</td><td>Justification</td></tr>
 <tr><td>Ease of use</td><td>10</td><td>It is controlled by in-built wifi and uses chain-pulley system</td></tr>
@@ -35,6 +36,7 @@
 </table>
 
 ## Design Idea 2:
+
 <table>
 <tr><td>Objectives</td><td>Score given</td><td>Justification</td></tr>
 <tr><td>Ease of use</td><td>20</td><td>Wireless connection and triangular wheels with movable chain system</td></tr>
