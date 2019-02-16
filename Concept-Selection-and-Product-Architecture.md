@@ -54,7 +54,7 @@
 <tr><td>Stability</td><td>Datum</td><td>It uses wheels with teeth which is a standard design</td></tr>
 <tr><td>Cost</td><td>Datum</td><td>It uses hooks connected to a conveyor belt </td></tr>
 <tr><td>Portability</td><td>Datum</td><td>Because it is wireless but also uses a joystick</td></tr>
-<tr><td>Energy consumption</td><td>Datum</td><td>Uses conveyor belt</td></tr>
+<tr><td>Energy consumption</td><td>Datum</td><td>Uses less number of motors</td></tr>
 </table>
 
 ## Design Idea 4:
