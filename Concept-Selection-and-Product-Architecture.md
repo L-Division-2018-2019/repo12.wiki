@@ -50,11 +50,11 @@
 
 <table>
 <tr><td>Objectives</td><td>Score given</td><td>Justification</td></tr>
-<tr><td>Ease of use</td><td>Datum</td><td>It is controlled by in-built wifi and uses chain-pulley system</td></tr>
-<tr><td>Stability</td><td>Datum</td><td>The base height is very less,hence the center of gravity shifts towards the bottom</td></tr>
-<tr><td>Cost</td><td>Datum</td><td>Uses chain-pulley and agitating mesh system</td></tr>
-<tr><td>Portability</td><td>Datum</td><td>Because it is wireless</td></tr>
-<tr><td>Energy consumption</td><td>Datum</td><td>Consumes same energy as datum</td></tr>
+<tr><td>Ease of use</td><td>Datum</td><td>It is controlled with bluetooth and joystick which is ideal</td></tr>
+<tr><td>Stability</td><td>Datum</td><td>It uses wheels with teeth which is a standard design</td></tr>
+<tr><td>Cost</td><td>Datum</td><td>It uses hooks connected to a conveyor belt </td></tr>
+<tr><td>Portability</td><td>Datum</td><td>Because it is wireless but also uses a joystick</td></tr>
+<tr><td>Energy consumption</td><td>Datum</td><td>Uses conveyor belt</td></tr>
 </table>
 
 ## Design Idea 4:
