@@ -82,6 +82,19 @@ The Design selected is Design Idea 2.
 <tr><td>4.</td><td>Alerting the user</td></tr>
 </table>
 
+# System Interaction Details Table:
+## Sub-system 1:-
+
+<table>
+<tr><td></td><td>Sub-system 2</td><td>Sub-system 3</td><td>Sub-system 4</td></tr>
+<tr><td>Energy interaction</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>Data interaction</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Material interaction</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>Spatial interaction</td><td>No</td><td>No</td><td>No</td></tr>
+</table>
+
+
+
 
 
 
