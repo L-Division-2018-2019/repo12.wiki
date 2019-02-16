@@ -127,7 +127,7 @@ The box which contains the resistors of different values for estimating and comp
 <tr><td>3</td><td>Breadboard 440 pts</td><td></td><td>It acts as a terminal point or junction point for connecting all the components</td><td>http://wiring.org.co/learning/tutorials/breadboard/</td></tr>
 <tr><td>4</td><td> </td><td>Toy servo SG90</td><td>Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN</td><td>https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=5&cad=rja&uact=8&ved=2ahUKEwiH4JSC24_gAhUBO48KHd2NBxkQFjAEegQIABAQ&url=https%3A%2F%2Fwww.jameco.com%2Fjameco%2Fworkshop%2Fhowitworks%2Fhow-servo-motors-work.html&usg=AOvVaw2QvvpGV_CmQfoPZ9PEH5cQ</td></tr>
 <tr><td>5</td><td></td><td>Stepper motor driver ULN2003</td><td>It uses the ULN2003 driver chip to amplify the control signal from the Arduino</td><td>https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=10&cad=rja&uact=8&ved=2ahUKEwjCwsLD24_gAhVOfH0KHQ6eDrUQFjAJegQICBAB&url=https%3A%2F%2Fwww.elecrow.com%2Fwiki%2Findex.php%3Ftitle%3DULN2003_Stepper_Motor_Driver&usg=AOvVaw232exmZbMbyF_Wo33xILYZ</td></tr>
-
+</table>
 
 
 
