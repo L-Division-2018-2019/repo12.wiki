@@ -31,7 +31,7 @@
 <tr><td>Ease of use</td><td>10</td><td>It is controlled by in-built wifi and uses chain-pulley system</td></tr>
 <tr><td>Stability</td><td>16</td><td>The base height is very less,hence the center of gravity shifts towards the bottom</td></tr>
 <tr><td>Cost</td><td>7</td><td>Uses chain-pulley and agitating mesh system</td></tr>
-<tr><td>Portability</td>5</td><td>Because it is wireless</td></tr>
+<tr><td>Portability</td><td>5</td><td>Because it is wireless</td></tr>
 <tr><td>Energy consumption</td><td>0</td><td>Consumes same energy as datum</td></tr>
 </table>
 
@@ -42,7 +42,7 @@
 <tr><td>Ease of use</td><td>20</td><td>Wireless connection and triangular wheels with movable chain system</td></tr>
 <tr><td>Stability</td><td>16</td><td>Point of contact with triangular wheels is more when compared to wheels of datum</td></tr>
 <tr><td>Cost</td><td>7</td><td>Uses movable chain system on wheels and uses sound sensors which is costlier than datum</td></tr>
-<tr><td>Portability</td>5</td><td>Wireless connectivity </td></tr>
+<tr><td>Portability</td><td>5</td><td>Wireless connectivity </td></tr>
 <tr><td>Energy consumption</td><td>0</td><td>Consumes same energy as datum</td></tr>
 </table>
 
