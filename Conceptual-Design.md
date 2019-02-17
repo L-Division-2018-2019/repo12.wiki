@@ -36,7 +36,7 @@
 
 # Glass Box Representation:-
 
-![glass box](https://user-images.githubusercontent.com/46962383/52705513-16341000-2fa9-11e9-8708-d5984523732c.JPG)
+![glass box](https://user-images.githubusercontent.com/46962383/52910763-396d0100-32c2-11e9-8ee4-792cb3e7344d.JPG)
 
 
 # Morphological chart:-
