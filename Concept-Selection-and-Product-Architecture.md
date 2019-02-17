@@ -72,7 +72,11 @@
 
 The Design selected is Design Idea 2. 
 
-# Identified list of sub-systems:
+# Clustering of sub_function and functions in to sub system in glass box/functional tree:-
+
+
+
+# Identified list of sub-systems:-
 
 <table>
 <tr><td>Sl No</td><td>Sub-system name</td></tr>
