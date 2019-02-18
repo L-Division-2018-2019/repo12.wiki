@@ -96,25 +96,27 @@ The Design selected is Design Idea 2.
 <tr><td>Material interaction</td><td>No</td><td>No</td><td>No</td></tr>
 <tr><td>Spatial interaction</td><td>No</td><td>No</td><td>No</td></tr>
 </table>
+The data interaction between sub system 1 and all other sub systems is required to complete the task.
 
 ## Sub-system 2:-
 
 <table>
 <tr><td></td><td>Sub-system 1</td><td>Sub-system 3</td><td>Sub-system 4</td></tr>
 <tr><td>Energy interaction</td><td>No</td><td>No</td><td>No</td></tr>
-<tr><td>Data interaction</td><td>Yes</td><td>No</td><td>No</td></tr>
-<tr><td>Material interaction</td><td>No</td><td>Yes</td><td>No</td></tr>
+<tr><td>Data interaction</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>Material interaction</td><td>No</td><td>No</td><td>No</td></tr>
 <tr><td>Spatial interaction</td><td>No</td><td>Yes</td><td>No</td></tr>
 </table>
+There will be spatial interaction between sub system 2 and 3 where the collection bin is connected to the wheels.
 
 ## Sub-system 3:-
 
 <table>
 <tr><td></td><td>Sub-system 1</td><td>Sub-system 2</td><td>Sub-system 4</td></tr>
 <tr><td>Energy interaction</td><td>No</td><td>No</td><td>No</td></tr>
-<tr><td>Data interaction</td><td>Yes</td><td>NO</td><td>No</td></tr>
-<tr><td>Material interaction</td><td>No</td><td>Yes</td><td>No</td></tr>
-<tr><td>Spatial interaction</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>Data interaction</td><td>No</td><td>NO</td><td>No</td></tr>
+<tr><td>Material interaction</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><td>Spatial interaction</td><td>No</td><td>No</td><td>No</td></tr>
 </table>
 
 ## Sub-system 4:-
@@ -124,8 +126,8 @@ The Design selected is Design Idea 2.
 <tr><td>Energy interaction</td><td>No</td><td>No</td><td>No</td></tr>
 <tr><td>Data interaction</td><td>Yes</td><td>No</td><td>No</td></tr>
 <tr><td>Material interaction</td><td>No</td><td>No</td><td>No</td></tr>
-<tr><td>Spatial interaction</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>Spatial interaction</td><td>No</td><td>No</td><td>No</td></tr>
 </table>
-
+There is data interaction between sub system 4 and 1 where the message is sent to the controlling unit to dump the waste. 
 
 
