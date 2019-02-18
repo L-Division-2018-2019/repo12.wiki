@@ -72,6 +72,8 @@
 
 The Design selected is Design Idea 2. 
 
+
+
 # Clustering of sub_function and functions in to sub system in glass box/functional tree:-
 
 ![clustering](https://user-images.githubusercontent.com/46962383/52911137-c82f4d00-32c5-11e9-9d0f-9249b916255a.JPG)
