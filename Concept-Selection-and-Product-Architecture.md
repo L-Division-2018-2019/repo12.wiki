@@ -70,8 +70,7 @@
 
 # Selected Design:-
 
-The Design selected is Design Idea 2. 
-
+### The Design selected is Design Idea 2. 
 
 
 # Clustering of sub_function and functions in to sub system in glass box/functional tree:-
