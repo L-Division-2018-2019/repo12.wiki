@@ -45,7 +45,7 @@
 <tr><td>Movement</td><td>Pulley and Chain system</td><td>Triangular wheels with appropriate belt</td><td>Wheels with teeths</td><td>Three rotatable wheels</td></tr>
 <tr><td>Collection of waste</td><td>An agitating Showel in front with mesh on it</td><td>Movable showel in front with agitating mesh as robot's base</td><td>Hooks connected to a conveyer belt</td><td>Robotic arm</td></tr>
 <tr><td>Controlling of bot</td><td>remote control with inbuilt wifi</td><td>Bluetooth+remote</td><td>Bluetooth with joystick</td><td>Bluetooth</td></tr>
-<tr><td>Alerting the user</td><td>Led light</td><td>Sound sensor(beeping machine)</td><td>----</td><td>----</td></tr>  
+<tr><td>Alerting the user</td><td>![alert1](https://user-images.githubusercontent.com/46962383/52934973-0daf5100-337e-11e9-8d32-ea5793f7d8f2.JPG)  Led light</td><td>Sound sensor(beeping machine)</td><td>----</td><td>----</td></tr>  
 </table>
 
 # Concepts:-
