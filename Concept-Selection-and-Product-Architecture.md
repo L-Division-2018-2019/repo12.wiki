@@ -116,7 +116,7 @@ There will be spatial interaction between sub system 2 and 3 where the collectio
 <table>
 <tr><td></td><td>Sub-system 1</td><td>Sub-system 2</td><td>Sub-system 4</td></tr>
 <tr><td>Energy interaction</td><td>No</td><td>No</td><td>No</td></tr>
-<tr><td>Data interaction</td><td>No</td><td>NO</td><td>No</td></tr>
+<tr><td>Data interaction</td><td>No</td><td>No</td><td>No</td></tr>
 <tr><td>Material interaction</td><td>No</td><td>No</td><td>No</td></tr>
 <tr><td>Spatial interaction</td><td>No</td><td>No</td><td>No</td></tr>
 </table>
