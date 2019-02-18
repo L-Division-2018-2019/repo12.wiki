@@ -96,6 +96,7 @@ The Design selected is Design Idea 2.
 <tr><td>Material interaction</td><td>No</td><td>No</td><td>No</td></tr>
 <tr><td>Spatial interaction</td><td>No</td><td>No</td><td>No</td></tr>
 </table>
+Explanation:-
 The data interaction between sub system 1 and all other sub systems is required to complete the task.
 
 ## Sub-system 2:-
@@ -107,6 +108,7 @@ The data interaction between sub system 1 and all other sub systems is required 
 <tr><td>Material interaction</td><td>No</td><td>No</td><td>No</td></tr>
 <tr><td>Spatial interaction</td><td>No</td><td>Yes</td><td>No</td></tr>
 </table>
+Explanation:-
 There will be spatial interaction between sub system 2 and 3 where the collection bin is connected to the wheels.
 
 ## Sub-system 3:-
@@ -128,6 +130,7 @@ There will be spatial interaction between sub system 2 and 3 where the collectio
 <tr><td>Material interaction</td><td>No</td><td>No</td><td>No</td></tr>
 <tr><td>Spatial interaction</td><td>No</td><td>No</td><td>No</td></tr>
 </table>
+Explanation:-
 There is data interaction between sub system 4 and 1 where the message is sent to the controlling unit to dump the waste. 
 
 
