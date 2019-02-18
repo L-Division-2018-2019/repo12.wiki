@@ -53,7 +53,7 @@
 ## Concept 1:-
 This concept is created by taking the means for all the four functions. For movement Mean 1 is chosen,for collection of waste Mean 1 is chosen,for controlling of bot Mean 1 is chosen and for alerting the user Mean 1 is chosen.
  
-![concept 1](https://user-images.githubusercontent.com/46962383/52730510-937b7700-2fe1-11e9-9ccf-e7cbc4b8e4e3.jpg)
+![new doc 2019-02-18 15 47 45_1 613](https://user-images.githubusercontent.com/46962383/52944262-0d6e8000-3395-11e9-9748-2e7486c61c81.jpg)
 
 
 ## Concept 2:-
