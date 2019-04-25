@@ -6,7 +6,7 @@
 ![subsystemflowchart](https://user-images.githubusercontent.com/46962383/56727174-c6728180-676d-11e9-9384-313a539c62ae.JPG)
 
 ## Circuit diagram:-
-
+![Circuit 2](https://user-images.githubusercontent.com/46962383/56727398-3aad2500-676e-11e9-9b2f-2617c9dd6c12.JPG)
 
 ## Bill Of Materials(BOM):-
 ![subsystem bill of materials](https://user-images.githubusercontent.com/46962383/56727268-f3bf2f80-676d-11e9-8f13-5659731ad7f3.JPG)
