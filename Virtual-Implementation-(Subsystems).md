@@ -3,13 +3,13 @@
 
 
 ## Flow chart:-
-
+![subsystemflowchart](https://user-images.githubusercontent.com/46962383/56727174-c6728180-676d-11e9-9384-313a539c62ae.JPG)
 
 ## Circuit diagram:-
 
 
 ## Bill Of Materials(BOM):-
-
+![subsystem bill of materials](https://user-images.githubusercontent.com/46962383/56727268-f3bf2f80-676d-11e9-8f13-5659731ad7f3.JPG)
 
 
 # Subsystem 2:- Collection and Alerting
