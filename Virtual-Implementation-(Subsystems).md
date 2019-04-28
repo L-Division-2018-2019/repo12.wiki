@@ -1,7 +1,7 @@
 # Subsystem 1:- Movement and Controlling
 ## 3D modelling:-
 ![box](https://user-images.githubusercontent.com/46984017/56862720-b35ced00-69cb-11e9-830e-16426a3e576f.JPG)
-![asdf](https://user-images.githubusercontent.com/46984017/56862854-ea7fce00-69cc-11e9-954f-e2e3fa81034c.JPG)
+
 
 
 ## Flow chart:-
