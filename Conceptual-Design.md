@@ -4,7 +4,7 @@
 
 # List of main functions of a system:-
 * It should accept the mode of operation from the user.
-* It should be able to clean on the shore of the beach as well as the waste floating on water.
+* It should be able to clean on the shore of the beach.
 * It should alert the user when the threshold weight of the garbage is attained.
 * It should dump waste in the dustbin.
 * It will be able to level the sand.
