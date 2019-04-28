@@ -9,7 +9,7 @@ When button 2 pressed on app, both motors starts in counter-clockwise direction 
 When button 3 pressed on app, right motor stops while left motor runs in clockwise direction making the bot move in right direction.
 
 * CASE 4:
-When button 3 pressed on app, left motor stops while right motor runs in clockwise direction making the bot move in left direction.
+When button 4 pressed on app, left motor stops while right motor runs in clockwise direction making the bot move in left direction.
 
 * CASE 5:
 When button 7 pressed on app, all the motors stops simultaneously making the bot to stop.
