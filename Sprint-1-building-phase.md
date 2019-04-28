@@ -32,49 +32,36 @@ With the help of Bluetooth module we can send the appropriate function to the bo
 * void loop() {
 *   char data;
 *   data=Serial.read();
-*   int IR_STATE=digitalRead(8);
-*   if(data=='1' && IR_STATE==HIGH)/*FORWARD*/
+*   if(data=='1')/*FORWARD*/
 *   {
-*   digitalWrite(2,HIGH);
-*   digitalWrite(3,LOW);
-*   digitalWrite(4,HIGH);
-*   digitalWrite(5,LOW);
-*   digitalWrite(6,HIGH);
-*   digitalWrite(7,HIGH);
-*   digitalWrite(9,HIGH);
+*      digitalWrite(2,HIGH);
+*      digitalWrite(3,LOW);
+*      digitalWrite(4,HIGH);
+*      digitalWrite(5,LOW);
 *   }
 *   
-*   else if(data=='2'&& IR_STATE==HIGH)/*BACKWARDS*/
+*   else if(data=='2')/*BACKWARDS*/
 *   {
-*   digitalWrite(2,LOW);
-*   digitalWrite(3,HIGH);
-*   digitalWrite(4,LOW);
-*   digitalWrite(5,HIGH);
-*   digitalWrite(6,HIGH);
-*   digitalWrite(7,HIGH);
-*   digitalWrite(9,HIGH);
+*      digitalWrite(2,LOW);
+*      digitalWrite(3,HIGH);
+*      digitalWrite(4,LOW);
+*      digitalWrite(5,HIGH);
 *   }
 *   
-*   else if(data=='3'&& IR_STATE==HIGH)/*RIGHT*/
+*   else if(data=='3')/*RIGHT*/
 *   {
-*   digitalWrite(2,HIGH);
-*   digitalWrite(3,LOW);
-*   digitalWrite(4,HIGH);
-*   digitalWrite(5,HIGH);
-*   digitalWrite(6,HIGH);
-*   digitalWrite(7,HIGH);
-*   digitalWrite(9,HIGH);
+*      digitalWrite(2,HIGH);
+*      digitalWrite(3,LOW);
+*      digitalWrite(4,HIGH);
+*      digitalWrite(5,HIGH);
 *   }
 
-*   else if(data=='4'&& IR_STATE==HIGH)/*LEFT*/
+*   else if(data=='4')/*LEFT*/
 *   {
-*   digitalWrite(2,HIGH);
-*   digitalWrite(3,HIGH);
-*   digitalWrite(4,HIGH);
-*   digitalWrite(5,LOW);
-*   digitalWrite(6,HIGH);
-*   digitalWrite(7,HIGH);
-*   digitalWrite(9,HIGH); 
+*      digitalWrite(2,HIGH);
+*      digitalWrite(3,HIGH);
+*      digitalWrite(4,HIGH);
+*      digitalWrite(5,LOW);
 *   }
 
 
