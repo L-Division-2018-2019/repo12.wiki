@@ -22,7 +22,7 @@ With the help of Bluetooth module we can send the appropriate function to the bo
 * void setup() {
 *   Serial.begin(9600);
 *   pinMode(13,OUTPUT);
-*   
+ 
 *   pinMode(2,OUTPUT);
 *   pinMode(3,OUTPUT);
 *   pinMode(4,OUTPUT);
